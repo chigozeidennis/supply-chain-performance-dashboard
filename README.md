@@ -14,8 +14,9 @@ Analyze logistics costs
 Track product quality metrics
 Support data-driven business decisions
 
-Dashboard Preview<img width="1427" height="796" alt="Screenshot 2026-06-21 142603" src="https://github.com/user-attachments/assets/5c1ec9b4-c3bc-4234-8499-314582c03c3f" />
-<img width="1430" height="798" alt="Screenshot 2026-06-21 142543" src="https://github.com/user-attachments/assets/e0486a4f-4aa1-4e86-aef9-784a3035f1fe" />
+<img width="1427" height="796" alt="Screenshot 2026-06-21 142603" src="https://github.com/user-attachments/assets/3fd9587d-c831-408c-bf7c-e229734f291e" />
+<img width="1430" height="798" alt="Screenshot 2026-06-21 142543" src="https://github.com/user-attachments/assets/076ef698-0c80-4737-a0f2-429d016cdf09" />
+
 Tools Used
 Power BI
 Power Query
@@ -71,24 +72,3 @@ Introduce supplier performance scorecards.
 
 Author Dennis Chigozie
 Aspiring Data Analyst passionate about transforming data into actionable business insights using Power BI, SQL, Excel, and Python.
-
-supply-chain-performance-dashboard/
-│
-├── README.md
-│
-├── data/
-│   └── supply_chain_data.csv
-│
-├── dashboard/
-│   └── Supply Chain Dashboard.pbix
-│
-├── images/
-│   ├── dashboard1.png
-│   └── dashboard2.png
-│
-└── docs/
-    └── project_report.pdf
-
-    Designed and developed an interactive Supply Chain Performance Dashboard in Power BI to analyze supplier performance, inventory management, logistics costs, and product quality metrics. Generated actionable insights that support operational efficiency and data-driven decision making.
-
-    
